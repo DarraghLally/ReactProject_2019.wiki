@@ -6,3 +6,5 @@ My app provides the following functions to satisfy CRUD:
 * Edit current Employee
 * Delete Employee
 * Display current employees
+
+I have also implemented a search component. This can be expanded to search for any piece of information stored on an employee.
